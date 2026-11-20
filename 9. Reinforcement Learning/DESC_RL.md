@@ -136,3 +136,14 @@ From your parent directory where your custom simulation script (`mujoco_sim.py`)
   ```
 
 Use your keyboard arrow keys and strafe keys within the interactive MuJoCo passive viewer window to command velocities and test your newly trained reinforcement learning policy live!
+
+## 5. Demonstration Video
+
+[Click here to view the video.](https://youtu.be/aHbJ7XNBGFI)
+
+## 6. Citations
+
+- **Unitree RL MjLab:** Unitree Robotics. *unitree_rl_mjlab*. GitHub: https://github.com/unitreerobotics/unitree_rl_mjlab
+- **MjLab:** *mjlab* training and execution framework built on MuJoCo.
+- **MuJoCo & MuJoCo Warp:** Rigid-body physics engine and GPU-accelerated simulation interface (`mujoco`, `mujoco-warp`).
+- **RSL-RL:** Reinforcement learning algorithm implementation used during policy training (`rsl_rl`).
